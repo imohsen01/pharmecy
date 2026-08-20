@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="داروخانه دامپزشکی نوریاقدی (دکتر فرهاد بازدار) در گلیداغ مراوه‌تپه - مرکز تخصصی تأمین دارو و مکمل‌های بالینی دام‌های صنعتی، اسب و حیوانات خانگی">
+  <meta name="keywords" content="داروخانه دامپزشکی نوریاقدی, دکتر فرهاد بازدار, دامپزشکی گلیداغ, دامپزشکی مراوه تپه, داروی اسب, مکمل دامداری, آنتی بیوتیک دامپزشکی, نسخه دامپزشکی">
+  <meta name="author" content="داروخانه دامپزشکی نوریاقدی - دکتر فرهاد بازدار">
+  <meta name="theme-color" content="#0d9488">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='8' y='8' width='48' height='48' rx='16' fill='%230d9488'/%3E%3Cpath d='M32 16V48M16 32H48' stroke='white' stroke-width='4.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23f59e0b'/%3E%3C/svg%3E">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="داروخانه دامپزشکی نوریاقدی | دکتر فرهاد بازدار">
+  <meta property="og:description" content="مرکز تخصصی تأمین دارو و مکمل‌های بالینی دام، طیور و حیوانات خانگی در گلیداغ مراوه‌تپه">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  
+  <title>داروخانه دامپزشکی نوریاقدی | دکتر فرهاد بازدار</title>
+
+  <!-- Google Fonts: Vazirmatn & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": "داروخانه دامپزشکی نوریاقدی",
+    "alternateName": "Nooriyaghadi Veterinary Pharmacy",
+    "description": "مرکز تخصصی تأمین دارو و مکمل‌های بالینی دام، طیور و حیوانات خانگی",
+    "telephone": "+989113075364",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "خیابان فراغی، بالاتر از اورژانس ۱۱۵",
+      "addressLocality": "گلیداغ، مراوه‌تپه",
+      "addressRegion": "گلستان",
+      "addressCountry": "IR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.63953335204202,
+      "longitude": 55.94059007962725
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday"],
+        "opens": "08:30",
+        "closes": "21:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Thursday",
+        "opens": "08:30",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "دکتر فرهاد بازدار",
+      "jobTitle": "دکترای حرفه‌ای دامپزشکی (D.V.M)"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Floating Ambient Glows & Particles Canvas -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="main-header" class="site-header">
+    <div class="header-container">
+      
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="صفحه اصلی داروخانه دامپزشکی نوریاقدی">
+        <div class="logo-icon-wrapper">
+          <img src="assets/logo.png" alt="لوگو داروخانه دامپزشکی نوریاقدی" class="brand-img">
+          <span class="pulse-ring"></span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">داروخانه دامپزشکی نوریاقدی</span>
+          <span class="brand-tagline">مدیریت: دکتر فرهاد بازدار</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu with Interactive Jumping Cat Companion -->
+      <nav class="desktop-nav" aria-label="منوی اصلی">
+        <ul class="nav-list" id="main-nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active" data-index="0">صفحه اصلی</a></li>
+          <li class="nav-item"><a href="#services" class="nav-link" data-index="1">خدمات و اقلام دارویی</a></li>
+          <li class="nav-item"><a href="#doctor" class="nav-link" data-index="2">دکتر فرهاد بازدار</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link" data-index="3">ساعات کاری و آدرس</a></li>
+        </ul>
+          
+          <!-- Realistic Animated Jumping Cat Companion -->
+          <div id="nav-cat-companion" class="nav-cat-companion" aria-hidden="true">
+            <div class="cat-jump-wrapper" id="cat-jump-wrapper">
+              <svg class="cat-svg-profile" viewBox="0 0 72 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="cat-fur-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#5b6b7d" />
+                    <stop offset="40%" stop-color="#3e4f63" />
+                    <stop offset="100%" stop-color="#1e293b" />
+                  </linearGradient>
+                  <linearGradient id="cat-belly-grad" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" stop-color="#6b7d8f" />
+                    <stop offset="100%" stop-color="#4a5d6f" />
+                  </linearGradient>
+                  <linearGradient id="cat-rim-grad" x1="0%" y1="0%" x2="30%" y2="100%">
+                    <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9" />
+                    <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.7" />
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+                  </linearGradient>
+                  <radialGradient id="cat-eye-glow" cx="45%" cy="40%" r="55%">
+                    <stop offset="0%" stop-color="#fbbf24" />
+                    <stop offset="55%" stop-color="#f59e0b" />
+                    <stop offset="100%" stop-color="#b45309" />
+                  </radialGradient>
+                  <filter id="cat-shadow" x="-25%" y="-25%" width="150%" height="150%">
+                    <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.35" />
+                  </filter>
+                </defs>
+
+                <g filter="url(#cat-shadow)" class="cat-figure">
+                  <!-- Fluffy tail - elegant S-curve -->
+                  <path class="cat-tail-anim" d="M16 50 C7 50 2 40 5 31 C7 25 11 23 13 26 C14 29 12 35 13 42 C14 47 17 49 21 48" stroke="url(#cat-fur-grad)" stroke-width="5.5" stroke-linecap="round" fill="none" />
+                  <path class="cat-tail-anim" d="M16 50 C7 50 2 40 5 31 C7 25 11 23 13 26" stroke="#64748b" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3" />
+
+                  <!-- Hind leg haunch -->
+                  <ellipse cx="23" cy="53" rx="6.5" ry="3.2" fill="#2a3a4d" />
+
+                  <!-- Main body - natural sitting posture -->
+                  <path d="M20 52 C18 44 20 36 24 30 C27 25 30 22 33 19 C33 15 32 11 35 6.5 C37 3 41 1 43 1 C45 0.5 47 3 46 5.5 L44 10 C48 8.5 51 9.5 52 12 C52.5 13.5 51 15.5 48 16 C50 18 49 22 46 25 C42 29 40 35 40 42 C40 48 42 52 43 54 Z" fill="url(#cat-fur-grad)" />
+
+                  <!-- Lighter belly/chest area -->
+                  <path d="M26 52 C26 46 27 40 30 34 C31.5 31 33 29 34 27 C32 31 30 38 30 46 C30 50 28 52 26 52 Z" fill="url(#cat-belly-grad)" opacity="0.4" />
+
+                  <!-- Back contour rim light -->
+                  <path d="M43 1 C45 0.5 47 3 46 5.5 L44 10 C48 8.5 51 9.5 52 12 C52.5 13.5 51 15.5 48 16 C50 18 49 22 46 25 C42 29 40 35 40 42 C40 48 42 52 43 54" stroke="url(#cat-rim-grad)" stroke-width="1.8" stroke-linecap="round" fill="none" />
+
+                  <!-- Far ear (left) with pink inner -->
+                  <path d="M34 7 L37.5 0.5 L40 8 Z" fill="#2a3a4d" />
+                  <path d="M35.5 6.5 L37.5 2 L39 7.5 Z" fill="#d4888e" opacity="0.5" />
+
+                  <!-- Near ear (right) with pink inner -->
+                  <path d="M42 5 L46 -1 L48 7 Z" fill="#3e4f63" />
+                  <path d="M43.5 4.5 L46 0.5 L47 6.5 Z" fill="#d4888e" opacity="0.6" />
+
+                  <!-- Ear edge highlights -->
+                  <path d="M34 7 L37.5 0.5" stroke="#f59e0b" stroke-width="0.8" stroke-linecap="round" opacity="0.5" />
+                  <path d="M42 5 L46 -1" stroke="#f59e0b" stroke-width="0.8" stroke-linecap="round" opacity="0.4" />
+
+                  <!-- Head shape refinement -->
+                  <ellipse cx="49" cy="13.5" rx="3.5" ry="3" fill="#3e4f63" opacity="0.6" />
+
+                  <!-- Eye - realistic amber cat eye with vertical slit pupil -->
+                  <ellipse cx="46.5" cy="11.5" rx="2.4" ry="2.7" fill="#1a1a2e" />
+                  <ellipse cx="46.5" cy="11.5" rx="2" ry="2.3" fill="url(#cat-eye-glow)" />
+                  <ellipse cx="46.5" cy="11.5" rx="0.75" ry="2" fill="#1a1a2e" />
+                  <circle cx="45.5" cy="10.2" r="0.75" fill="#ffffff" opacity="0.9" />
+                  <circle cx="47.2" cy="12.5" r="0.35" fill="#ffffff" opacity="0.45" />
+
+                  <!-- Nose - pink triangle -->
+                  <path d="M51 14 L50 15.2 L52 15.2 Z" fill="#e8a0a8" />
+
+                  <!-- Mouth -->
+                  <path d="M51 15.4 C50.5 16.2 50 16 49.5 15.6" stroke="#2a3a4d" stroke-width="0.6" stroke-linecap="round" fill="none" />
+                  <path d="M51 15.4 C51.5 16.2 52 16 52.5 15.6" stroke="#2a3a4d" stroke-width="0.6" stroke-linecap="round" fill="none" />
+
+                  <!-- Whiskers - 6 realistic whiskers -->
+                  <line x1="53" y1="14" x2="65" y2="11" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" opacity="0.85" />
+                  <line x1="53" y1="15.2" x2="66" y2="15" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" opacity="0.85" />
+                  <line x1="52" y1="16.5" x2="64" y2="19.5" stroke="#cbd5e1" stroke-width="0.9" stroke-linecap="round" opacity="0.85" />
+                  <line x1="52" y1="13" x2="60" y2="9.5" stroke="#cbd5e1" stroke-width="0.6" stroke-linecap="round" opacity="0.45" />
+                  <line x1="51" y1="17" x2="59" y2="20.5" stroke="#cbd5e1" stroke-width="0.6" stroke-linecap="round" opacity="0.45" />
+
+                  <!-- Subtle fur stripes on back -->
+                  <path d="M36 20 C37 18 39 19 38 22" stroke="#1a2535" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.22" />
+                  <path d="M34 28 C35 26 37 27 36 30" stroke="#1a2535" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.18" />
+                  <path d="M38 35 C39 33 41 34 40 37" stroke="#1a2535" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.15" />
+
+                  <!-- Front paws - detailed -->
+                  <ellipse cx="37" cy="55" rx="5" ry="2.8" fill="#2a3a4d" />
+                  <ellipse cx="27" cy="55" rx="5.5" ry="2.8" fill="#1e293b" />
+                  <!-- Toe hints -->
+                  <circle cx="34.5" cy="55.5" r="0.7" fill="#3e4f63" opacity="0.4" />
+                  <circle cx="37" cy="55" r="0.7" fill="#3e4f63" opacity="0.4" />
+                  <circle cx="39.5" cy="55.5" r="0.7" fill="#3e4f63" opacity="0.4" />
+                </g>
+              </svg>
+            </div>
+            <!-- Active Underline Glow Bar -->
+            <div class="nav-active-glow-bar"></div>
+          </div>
+      </nav>
+
+      <!-- Action Button & Mobile Toggle -->
+      <div class="header-actions">
+        <a href="tel:09113075364" class="btn btn-primary btn-glow">
+          <i class="fa-solid fa-phone-volume"></i>
+          <span>۰۹۱۱-۳۰۷-۵۳۶۴</span>
+        </a>
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="باز کردن منو" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link active"><i class="fa-solid fa-house"></i> صفحه اصلی</a></li>
+        <li><a href="#services" class="mobile-nav-link"><i class="fa-solid fa-capsules"></i> خدمات و اقلام دارویی</a></li>
+        <li><a href="#doctor" class="mobile-nav-link"><i class="fa-solid fa-user-doctor"></i> درباره دکتر فرهاد بازدار</a></li>
+        <li><a href="#contact" class="mobile-nav-link"><i class="fa-solid fa-location-dot"></i> ساعات کاری و آدرس</a></li>
+      </ul>
+      <div class="mobile-drawer-cta">
+        <a href="tel:09113075364" class="btn btn-primary w-100">
+          <i class="fa-solid fa-phone"></i> ۰۹۱۱-۳۰۷-۵۳۶۴
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      
+      <!-- Right Column: Content & Trust -->
+      <div class="hero-content">
+        
+        <!-- Live Status Pill -->
+        <div class="status-pill">
+          <span class="status-indicator-dot"></span>
+          <span class="status-pill-text">تأمین تخصصی داروهای کمیاب و مکمل‌های بالینی</span>
+          <span class="status-pill-badge">دارای پروانه رسمی</span>
+        </div>
+
+        <h1 class="hero-title">
+          مرکز تخصصی تأمین دارو و مکمل‌های 
+          <span class="highlight-gradient">دام، طیور و حیوانات خانگی</span>
+        </h1>
+
+        <p class="hero-description">
+          داروخانه دامپزشکی نوریاقدی با نظارت مستقیم دکتر فرهاد بازدار؛ تأمین فوری آنتی‌بیوتیک‌ها، مکمل‌های تخصصی درمانی، سرم‌های الکترولیتی و ارائه مشاوره دقیق فارماکوویژیلانس و دوزسنجی برای فارم‌ها، درمانگاه‌ها و سرپرستان حیوانات در منطقه گلیداغ و مراوه‌تپه.
+        </p>
+
+        <!-- CTA Action Buttons -->
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" onclick="openConsultationModal()">
+            <i class="fa-solid fa-file-prescription"></i>
+            <span>استعلام سریع موجودی نسخه</span>
+          </button>
+          <a href="#services" class="btn btn-glass btn-large">
+            <i class="fa-solid fa-boxes-stacked"></i>
+            <span>مشاهده دسته‌بندی داروها</span>
+          </a>
+        </div>
+
+        <!-- Trust Metrics -->
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-number">+<span class="counter" data-target="10">۱۰</span></div>
+            <div class="stat-label">ده سال سابقه</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="100">۱۰۰</span>٪</div>
+            <div class="stat-label">اصالت قطعی اقلام دارویی</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <div class="stat-number">+<span class="counter" data-target="10000">۱۰،۰۰۰</span></div>
+            <div class="stat-label">نسخه و مشاوره موفق</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Left Column: 3D Vector Animal Illustration & Floating Glass Badges -->
+      <div class="hero-visual" id="hero-visual-card">
+        <div class="hero-card-wrapper">
+          
+          <!-- Image Frame with Ambient Light -->
+          <div class="hero-image-frame">
+            <img src="assets/hero-animals.jpg" alt="داروخانه دامپزشکی نوریاقدی دکتر فرهاد بازدار" class="hero-img" loading="eager">
+            <div class="image-overlay-glow"></div>
+          </div>
+
+          <!-- Floating Badge 1 (Top Left) -->
+          <div class="floating-badge badge-top-left float-anim-1">
+            <div class="badge-icon bg-teal">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="badge-text">
+              <strong>تاییدیه رسمی</strong>
+              <small>سازمان نظام دامپزشکی کشور</small>
+            </div>
+          </div>
+
+          <!-- Floating Badge 2 (Bottom Right) -->
+          <div class="floating-badge badge-bottom-right float-anim-2">
+            <div class="badge-icon bg-blue">
+              <i class="fa-solid fa-stethoscope"></i>
+            </div>
+            <div class="badge-text">
+              <strong>دکتر فرهاد بازدار</strong>
+              <small>دوزسنجی بالینی و مشاوره دارویی</small>
+            </div>
+          </div>
+
+          <!-- Floating Badge 3 (Top Right Small) -->
+          <div class="floating-pill-badge float-anim-3">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <span>تأمین سریع اقلام کمیاب</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== QUICK SEARCH & FILTER BAR ==================== -->
+  <section class="supply-finder-bar">
+    <div class="container">
+      <div class="finder-glass-box">
+        <div class="finder-header">
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <div>
+            <h2>جستجو و دسترسی سریع به گروه‌های دارویی</h2>
+            <p>مشاهده رده‌های درمانی، آنتی‌بیوتیک‌ها، مکمل‌ها و اقلام درمانی داروخانه نوریاقدی</p>
+          </div>
+        </div>
+        <div class="finder-tabs" id="category-tabs">
+          <button type="button" class="tab-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> همه اقلام</button>
+          <button type="button" class="tab-btn" data-filter="pets"><i class="fa-solid fa-dog"></i> پت و حیوانات خانگی</button>
+          <button type="button" class="tab-btn" data-filter="livestock"><i class="fa-solid fa-cow"></i> دام بزرگ و صنعتی</button>
+          <button type="button" class="tab-btn" data-filter="equine"><i class="fa-solid fa-horse"></i> تخصصی اسب و کورس</button>
+          <button type="button" class="tab-btn" data-filter="consultation"><i class="fa-solid fa-stethoscope"></i> مشاوره و نسخه ترکیبی</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES & SUPPLY GRID ==================== -->
+  <section id="services" class="services-section">
+    <div class="container">
+      
+      <div class="section-heading text-center">
+        <span class="section-tag">دسته‌بندی اقلام و خدمات تخصصی</span>
+        <h2 class="section-title">خدمات جامع دارویی و درمانی دامپزشکی</h2>
+        <p class="section-subtitle">
+          تأمین معتبرترین برندهای دارویی مجاز ایرانی و وارداتی با استانداردهای فارماکوپیا تحت نظارت دکتر فرهاد بازدار
+        </p>
+      </div>
+
+      <div class="services-grid services-grid-3" id="services-container">
+        
+        <!-- Card 1: Large Animal & Livestock -->
+        <div class="service-card glass-card" data-category="livestock equine">
+          <div class="card-glow"></div>
+          <div class="card-icon-box bg-teal-grad">
+            <i class="fa-solid fa-cow"></i>
+          </div>
+          <div class="card-content">
+            <span class="card-badge">دام صنعتی، گاو، گوسفند و اسب</span>
+            <h3 class="card-title">داروهای تخصصی دام‌های بزرگ</h3>
+            <p class="card-desc">
+              تأمین انواع آنتی‌بیوتیک‌های وسیع‌الطیف تزریقی، هورمون‌های تنظیم چرخه تولیدمثل، ضدالتهاب‌های غیراستروئیدی، سرم‌های الکترولیتی و مکمل‌های بالینی گاوداری‌ها و گله‌ها.
+            </p>
+            <ul class="card-features">
+              <li><i class="fa-solid fa-check"></i> پنی‌سیلین، تایلوزین، انروفلوکساسین، اکسی‌تتراسایکلین</li>
+              <li><i class="fa-solid fa-check"></i> فلونکسین مگلومین، کتوپروفن و دگزامتازون</li>
+              <li><i class="fa-solid fa-check"></i> ویتامین‌های AD3E، فسفر، کلسیم-بوروفسفات و آهن</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <button class="card-btn" onclick="openCategoryModal('livestock')">
+              <span>اطلاعات اقلام موجود</span>
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: Pets & Small Animals -->
+        <div class="service-card glass-card" data-category="pets">
+          <div class="card-glow"></div>
+          <div class="card-icon-box bg-blue-grad">
+            <i class="fa-solid fa-cat"></i>
+          </div>
+          <div class="card-content">
+            <span class="card-badge">سگ، گربه، پرندگان و اگزوتیک</span>
+            <h3 class="card-title">داروها و مکمل‌های حیوانات خانگی</h3>
+            <p class="card-desc">
+              مجموعه کامل داروهای قلبی-عروقی، سیستم ادراری و کلیوی، گوارشی، ضد انگل‌های داخلی و خارجی (قرص، قطره Spot-on، قلاده) و مکمل‌های تخصصی پوست، مو و مفاصل.
+            </p>
+            <ul class="card-features">
+              <li><i class="fa-solid fa-check"></i> قرص‌ها و قطره‌های ضدانگل نکست‌گارد، براوکتو و میل‌بمایسین</li>
+              <li><i class="fa-solid fa-check"></i> مکمل‌های کندروئیتین، گلوکزامین و امگا ۳-۶-۹</li>
+              <li><i class="fa-solid fa-check"></i> قطره‌های چشم و گوش بالینی و آنتی‌بیوتیک‌های پالاتیبل</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <button class="card-btn" onclick="openCategoryModal('pets')">
+              <span>اطلاعات اقلام موجود</span>
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3: Prescription & Pharmacotherapy Consultation -->
+        <div class="service-card glass-card" data-category="consultation all">
+          <div class="card-glow"></div>
+          <div class="card-icon-box bg-emerald-grad">
+            <i class="fa-solid fa-stethoscope"></i>
+          </div>
+          <div class="card-content">
+            <span class="card-badge">پشتیبانی تخصصی فارماکولوژی</span>
+            <h3 class="card-title">مشاوره نسخه‌پیچی و فارماکوویژیلانس</h3>
+            <p class="card-desc">
+              بررسی تداخلات دارویی نسخ ارجاعی، محاسبه دقیق دوز دارو بر اساس وزن و گونه حساس، پیشنهاد جایگزین‌های درمانی در زمان کمبود دارویی و آماده‌سازی داروهای ترکیبی دامپزشکی.
+            </p>
+            <ul class="card-features">
+              <li><i class="fa-solid fa-check"></i> مشاوره علمی مستقیم با دکتر فرهاد بازدار</li>
+              <li><i class="fa-solid fa-check"></i> تنظیم دقیق رژیم مصرفی متناسب با نژادهای حساس (MDR1)</li>
+              <li><i class="fa-solid fa-check"></i> پشتیبانی تلفنی و برخط برای کلینیک‌های همکار</li>
+            </ul>
+          </div>
+          <div class="card-footer">
+            <button class="card-btn" onclick="openConsultationModal()">
+              <span>درخواست مشاوره فوری</span>
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== DOCTOR PROFILE SECTION ==================== -->
+  <section id="doctor" class="doctor-section">
+    <div class="container">
+      
+      <div class="doctor-card-wrapper glass-card-solid">
+        <div class="doctor-grid">
+          
+          <!-- Doctor Portrait Frame with Glowing Aura -->
+          <div class="doctor-image-col">
+            <div class="doctor-avatar-container">
+              <div class="avatar-glow-ring"></div>
+              <div class="avatar-border">
+                <img src="assets/doctor-portrait.jpg" alt="دکتر فرهاد بازدار مسئول فنی داروخانه دامپزشکی نوریاقدی" class="doctor-avatar-img" loading="lazy">
+              </div>
+              <div class="avatar-badge">
+                <i class="fa-solid fa-certificate"></i>
+                <span>مسئول فنی و سرپرست داروخانه</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Doctor Bio & Credentials -->
+          <div class="doctor-content-col">
+            
+            <div class="doctor-badge-top">
+              <i class="fa-solid fa-user-doctor"></i>
+              <span>معرفی مؤسس و مسئول فنی داروخانه</span>
+            </div>
+
+            <h2 class="doctor-name">دکتر فرهاد بازدار</h2>
+            <div class="doctor-degrees">
+              <span class="degree-tag">D.V.M - دکترای حرفه‌ای دامپزشکی</span>
+              <span class="degree-tag">فارماکولوژی بالینی و مدیریت داروخانه</span>
+            </div>
+
+            <div class="system-code-box">
+              <i class="fa-solid fa-id-card"></i>
+              <span>سازمان نظام دامپزشکی جمهوری اسلامی ایران</span>
+            </div>
+
+            <p class="doctor-bio-text">
+              فارغ‌التحصیل دکترای حرفه‌ای دامپزشکی با بیش از ۱۵ سال سابقه مستمر در مدیریت داروخانه‌های دامپزشکی، تدوین پروتکل‌های پیشگیری و درمان در فارم‌های صنعتی، و تامین اختصاصی داروهای کمیاب بالینی سگ، گربه، اسب و پرندگان. متعهد به بالاترین استانداردهای اخلاق پزشکی، اصالت دارو و مشاوره دقیق دوزاژ برای همکاران دامپزشک، دامداران و سرپرستان حیوانات در داروخانه دامپزشکی نوریاقدی.
+            </p>
+
+            <!-- Verification Medals -->
+            <div class="doctor-medals-grid">
+              <div class="medal-item">
+                <div class="medal-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="medal-text">
+                  <strong>پروانه رسمی تأسیس و مسئولیت فنی</strong>
+                  <small>دارای پروانه رسمی نظارت و فعالیت دامپزشکی</small>
+                </div>
+              </div>
+
+              <div class="medal-item">
+                <div class="medal-icon"><i class="fa-solid fa-microscope"></i></div>
+                <div class="medal-text">
+                  <strong>عضو انجمن علمی درمانگاه‌های دامپزشکی</strong>
+                  <small>دارای سوابق و دوره‌های تخصصی فارماکولوژی بالینی</small>
+                </div>
+              </div>
+
+              <div class="medal-item">
+                <div class="medal-icon"><i class="fa-solid fa-pills"></i></div>
+                <div class="medal-text">
+                  <strong>تأمین مستقیم از شبکه دارویی معتبر</strong>
+                  <small>تضمین سلامت، اصالت و انقضای استاندارد اقلام</small>
+                </div>
+              </div>
+
+              <div class="medal-item">
+                <div class="medal-icon"><i class="fa-solid fa-hand-holding-medical"></i></div>
+                <div class="medal-text">
+                  <strong>مشاور بالینی فارماکوویژیلانس</strong>
+                  <small>پایش عوارض جانبی و تداخلات دارویی بیماران</small>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT, OPERATING HOURS & MAP ==================== -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      
+      <div class="section-heading text-center">
+        <span class="section-tag">راه‌های ارتباطی و مراجعه حضوری</span>
+        <h2 class="section-title">ساعات کاری، تماس و موقعیت مکانی</h2>
+        <p class="section-subtitle">
+          آماده پاسخگویی به استعلامات دارویی دامداران، کلینیک‌ها و مراجعین محترم در داروخانه دامپزشکی نوریاقدی
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Column 1: Contact Cards & Live Hours Status -->
+        <div class="contact-info-col">
+          
+          <!-- Real-Time Working Hours Dynamic Card -->
+          <div class="info-card glass-card working-hours-card" id="working-hours-widget">
+            <div class="working-hours-header">
+              <div class="live-pulse-badge" id="live-hours-badge">
+                <span class="live-dot"></span>
+                <span id="live-hours-text">در حال محاسبه وضعیت...</span>
+              </div>
+              <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+            </div>
+            
+            <h3 class="card-sub-title">برنامه کاری داروخانه</h3>
+            
+            <div class="hours-table">
+              <div class="hours-row highlight-row">
+                <span class="day-name"><i class="fa-solid fa-calendar-day"></i> شنبه تا چهارشنبه:</span>
+                <span class="day-hours">۸:۳۰ صبح الی ۲۱:۳۰ یکسره</span>
+              </div>
+              <div class="hours-row">
+                <span class="day-name"><i class="fa-solid fa-calendar-day"></i> پنج‌شنبه‌ها:</span>
+                <span class="day-hours">۸:۳۰ صبح الی ۲۰:۰۰ یکسره</span>
+              </div>
+              <div class="hours-row holiday-row">
+                <span class="day-name"><i class="fa-solid fa-calendar-xmark"></i> جمعه‌ها و تعطیلات رسمی:</span>
+                <span class="day-hours">۱۰:۰۰ الی ۱۴:۰۰ (پذیرش نسخ اورژانسی)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Communication Options -->
+          <div class="contact-methods-grid">
+            
+            <!-- Direct Phone Call -->
+            <a href="tel:09113075364" class="contact-method-card glass-card">
+              <div class="method-icon bg-teal-soft">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="method-details">
+                <span class="method-label">تلفن مستقیم دکتر فرهاد بازدار</span>
+                <strong class="method-value" dir="ltr">۰۹۱۱-۳۰۷-۵۳۶۴</strong>
+                <small class="method-hint">کلیک برای برقراری تماس تلفنی مستقیم</small>
+              </div>
+            </a>
+
+            <!-- WhatsApp & Prescription Inquiry -->
+            <a href="https://wa.me/989113075364?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%AC%D9%87%D8%AA%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%20%D9%85%D9%88%D8%AC%D9%88%D8%AF%DB%8C%20%D8%AF%D8%A7%D8%B1%D9%88%DB%8C%20%D8%AF%D8%A7%D9%85%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%20%D9%86%D9%88%D8%B1%DB%8C%D8%A7%D9%82%D8%AF%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener noreferrer" class="contact-method-card glass-card whatsapp-card">
+              <div class="method-icon bg-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div class="method-details">
+                <span class="method-label">پشتیبانی و ارسال نسخه در واتس‌اپ</span>
+                <strong class="method-value" dir="ltr">۰۹۱۱-۳۰۷-۵۳۶۴</strong>
+                <small class="method-hint">ارسال عکس نسخه و استعلام سریع</small>
+              </div>
+            </a>
+
+            <!-- Physical Address -->
+            <div class="contact-method-card glass-card full-width">
+              <div class="method-icon bg-blue-soft">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="method-details">
+                <span class="method-label">نشانی دقیق داروخانه</span>
+                <p class="method-address">
+                  گلستان، مراوه‌تپه، شهر گلی‌داغ، خیابان فراغی، بالاتر از اورژانس ۱۱۵، داروخانه دامپزشکی نوریاقدی
+                </p>
+                <button class="copy-address-btn" onclick="copyPharmacyAddress()">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>کپی کردن نشانی پستی</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Column 2: Stylized Map Box & Quick Navigation Routing -->
+        <div class="map-col">
+          <div class="map-frame-card glass-card">
+            
+            <!-- Map Interactive Canvas Header -->
+            <div class="map-top-bar">
+              <div class="map-title-wrap">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <span>مسیریابی دقیق داروخانه نوریاقدی (گلی‌داغ)</span>
+              </div>
+              <span class="map-zone-badge">خیابان فراغی - بالاتر از اورژانس ۱۱۵</span>
+            </div>
+
+            <!-- Stylized Interactive Map Container with Real Golidagh Map Image -->
+            <div class="map-viewport" id="map-visual-box">
+              <a href="https://www.google.com/maps/dir/?api=1&destination=37.63953335204202,55.94059007962725" target="_blank" rel="noopener noreferrer" class="map-background-layer" title="کلیک برای مسیریابی مستقیم در گوگل مپس">
+                <!-- Real Golidagh Map Screenshot Image -->
+                <img src="assets/golidagh-map.png" alt="نقشه خیابان فراغی شهر گلیداغ و موقعیت داروخانه دامپزشکی نوریاقدی" class="real-map-img" loading="lazy">
+                <div class="map-overlay-vignette"></div>
+
+                <!-- Dynamic Location Pin Marker above 115 Emergency Station -->
+                <div class="map-pin-marker golidagh-pin">
+                  <div class="pin-pulse"></div>
+                  <div class="pin-card">
+                    <i class="fa-solid fa-prescription-bottle-medical"></i>
+                    <span>داروخانه دامپزشکی نوریاقدی (دکتر فرهاد بازدار)</span>
+                  </div>
+                </div>
+
+                <!-- Corner Pet Silhouette Vector -->
+                <div class="corner-pet-illustration" title="حیوانات تحت پوشش">
+                  <svg viewBox="0 0 100 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 70C20 50 35 40 45 40C55 40 70 50 70 70" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="45" cy="30" r="14" fill="#0d9488" opacity="0.8"/>
+                    <path d="M33 22C30 14 26 22 28 32" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M57 22C60 14 64 22 62 32" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="75" cy="45" r="10" fill="#f59e0b" opacity="0.8"/>
+                    <path d="M70 38L72 30L77 37" fill="#f59e0b"/>
+                    <path d="M78 37L83 30L84 39" fill="#f59e0b"/>
+                  </svg>
+                </div>
+              </a>
+            </div>
+
+            <!-- 1-Click Navigation Apps Selector with Real Coordinates -->
+            <div class="navigation-apps-bar">
+              <span class="nav-apps-title"><i class="fa-solid fa-route"></i> مسیریابی مستقیم به داروخانه:</span>
+              <div class="nav-buttons-group">
+                <a href="https://neshan.org/maps/@37.639533,55.940590,16z" target="_blank" rel="noopener noreferrer" class="nav-app-btn neshan-btn">
+                  <i class="fa-solid fa-diamond-turn-right"></i> نشان (Neshan)
+                </a>
+                <a href="https://balad.ir/location?latitude=37.63953335204202&longitude=55.94059007962725" target="_blank" rel="noopener noreferrer" class="nav-app-btn balad-btn">
+                  <i class="fa-solid fa-location-arrow"></i> بلد (Balad)
+                </a>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=37.63953335204202,55.94059007962725" target="_blank" rel="noopener noreferrer" class="nav-app-btn google-btn">
+                  <i class="fa-brands fa-google"></i> Google Maps
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-ambient-glow"></div>
+    <div class="container">
+      
+      <!-- Top Footer Content -->
+      <div class="footer-top-grid">
+        
+        <!-- Column 1: Brand & Identity -->
+        <div class="footer-brand-col">
+          <div class="footer-logo">
+            <img src="assets/logo.png" alt="لوگو داروخانه دامپزشکی نوریاقدی" class="brand-img footer-brand-img">
+            <div>
+              <span class="footer-brand-title">داروخانه دامپزشکی نوریاقدی</span>
+              <small class="footer-brand-sub">مدیریت: دکتر فرهاد بازدار</small>
+            </div>
+          </div>
+
+          <p class="footer-about-text">
+            داروخانه دامپزشکی نوریاقدی مرجع رسمی تأمین اقلام دارویی، سرم‌ها، آنتی‌بیوتیک‌ها و مکمل‌های پیشرفته درمانی برای دام‌های سنگین، فارم‌های صنعتی، اسب و حیوانات خانگی در منطقه مراوه‌تپه و گلیداغ است.
+          </p>
+
+          <!-- Social Media with Glow Effect -->
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn glow-insta" aria-label="اینستاگرام">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" class="social-icon-btn glow-tg" aria-label="تلگرام">
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://wa.me/989113075364" target="_blank" rel="noopener noreferrer" class="social-icon-btn glow-wa" aria-label="واتس‌اپ">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn glow-in" aria-label="لینکدین">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">دسترسی سریع</h4>
+          <ul class="footer-links-list">
+            <li><a href="#hero"><i class="fa-solid fa-angle-left"></i> صفحه اصلی</a></li>
+            <li><a href="#services"><i class="fa-solid fa-angle-left"></i> دسته‌بندی اقلام دارویی</a></li>
+            <li><a href="#doctor"><i class="fa-solid fa-angle-left"></i> بیوگرافی دکتر فرهاد بازدار</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-angle-left"></i> ساعات کاری و آدرس</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Category Highlights -->
+        <div class="footer-links-col">
+          <h4 class="footer-heading">گروه‌های درمانی</h4>
+          <ul class="footer-links-list">
+            <li><a href="#services"><i class="fa-solid fa-angle-left"></i> داروهای دام سنگین و صنعتی</a></li>
+            <li><a href="#services"><i class="fa-solid fa-angle-left"></i> فرآورده‌های درمانی اسب و کورس</a></li>
+            <li><a href="#services"><i class="fa-solid fa-angle-left"></i> مکمل‌ها و ضد انگل‌های پت</a></li>
+            <li><a href="#services"><i class="fa-solid fa-angle-left"></i> آنتی‌بیوتیک‌ها و سرم‌های تزریقی</a></li>
+            <li><a href="#services"><i class="fa-solid fa-angle-left"></i> داروهای تخصصی قلبی و کلیوی پت</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Important Regulatory Disclaimer -->
+        <div class="footer-disclaimer-col">
+          <div class="disclaimer-badge">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span>بیانیه سلب مسئولیت و الزامات قانونی</span>
+          </div>
+          <p class="disclaimer-text">
+            بر اساس ضوابط سازمان دامپزشکی کل کشور، این پایگاه اینترنتی صرفاً جنبه اطلاع‌رسانی، معرفی خدمات و مشاوره تخصصی دارد و هیچ‌گونه فروش آنلاین یا ارسال بدون نسخه برای داروهای تحت کنترل انجام نمی‌پذیرد. تحویل کلیه اقلام نسخه-محور منوط به حضور در محل داروخانه و ارائه نسخه معتبر دکتر دامپزشک می‌باشد.
+          </p>
+          <div class="license-tag">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>دارای پروانه رسمی نظارت و مسئولیت فنی</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Back to Top -->
+      <div class="footer-bottom-bar">
+        <p class="copyright-text">
+          © ۲۰۲۶ کلیه حقوق مادی و معنوی برای <strong>داروخانه دامپزشکی نوریاقدی (دکتر فرهاد بازدار)</strong> محفوظ است.
+        </p>
+        <button id="back-to-top" class="back-to-top-btn" aria-label="بازگشت به ابتدای صفحه">
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS & POPUPS ==================== -->
+  
+  <!-- Prescription & Quick Consultation Modal -->
+  <div id="consultation-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card glass-card-solid" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close-btn" onclick="closeConsultationModal()" aria-label="بستن پنجره">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-header">
+        <div class="modal-icon-wrap">
+          <i class="fa-solid fa-file-prescription"></i>
+        </div>
+        <div>
+          <h3 id="modal-title" class="modal-title">استعلام موجودی دارو و مشاوره با دکتر بازدار</h3>
+          <p class="modal-subtitle">اطلاعات داروی درخواستی یا نسخه دامپزشک را ثبت نمایید</p>
+        </div>
+      </div>
+
+      <form id="consultation-form" onsubmit="handleConsultationSubmit(event)">
+        <div class="form-group">
+          <label for="pet-type"><i class="fa-solid fa-paw"></i> نوع گونه / حیوان:</label>
+          <select id="pet-type" class="form-select" required>
+            <option value="" disabled selected>نوع حیوان را انتخاب کنید...</option>
+            <option value="دام سنگین (گاو، گوساله، گوسفند)">دام سنگین (گاو، گوساله، گوسفند)</option>
+            <option value="سگ و گربه (حیوانات خانگی)">سگ و گربه (حیوانات خانگی)</option>
+            <option value="اسب و کورس (Equine)">اسب و کورس (Equine)</option>
+            <option value="طیور و پرندگان زینتی">طیور و پرندگان زینتی</option>
+            <option value="سایر حیوانات خاص و اگزوتیک">سایر حیوانات خاص و اگزوتیک</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="medicine-name"><i class="fa-solid fa-capsules"></i> نام دارو یا شرح درخواست:</label>
+          <input type="text" id="medicine-name" class="form-input" placeholder="مثال: آموکسی‌سیلین تزریقی، قرص براوکتو، فلونکسین..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-phone"><i class="fa-solid fa-phone"></i> شماره تماس جهت پاسخگویی:</label>
+          <input type="tel" id="user-phone" class="form-input text-left" dir="ltr" placeholder="0911xxxxxxx" pattern="09[0-9]{9}" title="شماره موبایل ایرانی معتبر وارد کنید (مثال: 09113075364)" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-note"><i class="fa-regular fa-comment-dots"></i> توضیحات تکمیلی (وزن، سن یا دستور مصرف):</label>
+          <textarea id="user-note" class="form-textarea" rows="3" placeholder="در صورت وجود توضیحات خاص یادداشت فرمایید..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary w-100">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>ثبت درخواست و استعلام فوری</span>
+          </button>
+          <a id="whatsapp-direct-link" href="https://wa.me/989113075364" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp w-100">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>ارسال مستقیم عکس نسخه در واتس‌اپ</span>
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Category Details Modal -->
+  <div id="category-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-card glass-card-solid" role="dialog" aria-modal="true">
+      <button class="modal-close-btn" onclick="closeCategoryModal()" aria-label="بستن پنجره">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="category-modal-content">
+        <!-- Dynamic Category Details injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
