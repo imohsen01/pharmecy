@@ -6,6 +6,12 @@
 (function () {
   'use strict';
 
+  /* ==================== CONFIGURATION & UNIFIED DATA ==================== */
+  /* 
+   * توجه مهم: داده‌های CONFIG.categoryData مرجع اصلی اطلاعات دسته‌بندی‌ها و اقلام دارویی هستند.
+   * این داده‌ها با کارت‌های بخش #services-container در فایل HTML هماهنگ هستند.
+   * در صورت اعمال تغییر در نام داروها یا دسته‌بندی‌ها، لطفاً هر دو بخش (JS و HTML) را همزمان به‌روزرسانی فرمایید.
+   */
   const CONFIG = {
     phone: '09113075364',
     address: 'گلستان، مراوه‌تپه، شهر گلی‌داغ، خیابان فراغی، بالاتر از اورژانس ۱۱۵، داروخانه دامپزشکی نوریاقدی (دکتر فرهاد بازدار) — تلفن: ۰۹۱۱۳۰۷۵۳۶۴',
@@ -14,11 +20,11 @@
         title: 'داروها و مکمل‌های دام سنگین و صنعتی',
         icon: 'fa-cow',
         colorClass: 'bg-teal-grad',
-        description: 'فهرست جامع فرآورده‌های درمانی اختصاصی گاو شیری و پرواری، گوسفند، بز و فارم‌های پرورش اسب در داروخانه نوریاقدی:',
+        description: 'فهرست جامع فرآورده‌های درمانی اختصاصی گاو شیری و پرواری، گوسفند، بز و فارم‌های پرورش صنعتی در داروخانه نوریاقدی:',
         items: [
           'آنتی‌بیوتیک‌های وسیع‌الطیف تزریقی (تایلوزین، اکسی‌تتراسایکلین LA، انروفلوکساسین، پنی‌سیلین-استرپتومایسین، فلورفنیکل)',
           'ضدالتهاب‌ها و مسکن‌های عضلانی-اسکلتی (فلونکسین مگلومین، ملوکسیکام، کتوپروفن، دگزامتازون)',
-          'هورمون‌های بیوتکنولوژی تولیدمثل (PGF2a، گنادورلین، اوستادیول، پروژسترون اسفنج و CIDR)',
+          'هورمون‌های بیوتکنولوژی تولیدمثل (PGF2a، گنادورلین، اوسترادیول، پروژسترون اسفنج و CIDR)',
           'مکمل‌های فسفره، کلسیم تزریقی (کلسیم بوروگلوکونات)، ویتامین‌های AD3E، سلنیوم-E و آهن دکستران',
           'ضدانگل‌های فلوک‌کش و کرم‌کش (آلبندازول، تریکلابندازول، ایورمکتین ۱٪ و کلوزانتل)'
         ]
@@ -32,12 +38,43 @@
           'ضدانگل‌های خوراکی و قطره‌ای (NextGard Spectra، Bravecto، Milbemycin، Drontal Plus، Advocate)',
           'داروهای تخصصی سیستم قلبی-کلیوی و فشار خون (Pimobendan، Enalapril، Benazepril، Semintra)',
           'مکمل‌های مفاصل و ضد آرتروز (غضروف‌ساز با گلوکزامین، کندروئیتین، MSM، روغن ماهی امگا ۳ خالص)',
-          'قطره‌های تخصصی چشم و گوش (سایپروفلوکساسین، جنتامایسین، اوتوسنت و لوسیون‌های گوش)',
+          'قطره‌های تخصصی چشم و گوش (سیپروفلوکساسین، جنتامایسین، اوتوسنت و لوسیون‌های گوش)',
           'آنتی‌بیوتیک‌های طعم‌دار پالاتیبل (کلاواموکس، سفالکسین و مترونیدازول با پذیرش آسان توسط پت)'
+        ]
+      },
+      equine: {
+        title: 'داروها و مکمل‌های تخصصی اسب و کورس (Equine)',
+        icon: 'fa-horse',
+        colorClass: 'bg-amber-grad',
+        description: 'تأمین برترین برندهای مکمل‌های مفصلی، تنفسی، الکترولیت‌ها و داروهای تخصصی اسب‌های مسابقه‌ای و پرورشی:',
+        items: [
+          'مکمل‌های پیشرفته مفاصل و غضروف‌ساز (Hyaluronic Acid، Glucosamine، Chondroitin، MSM)',
+          'ضدالتهاب‌ها و مسکن‌های عضلانی-اسکلتی ویژه اسب (Phenylbutazone، Flunixin Meglumine)',
+          'الکترولیت‌های بالینی، پودرهای هیدراتاسیون و پاست‌های ریکاوری پس از مسابقه',
+          'خمیرها و ژل‌های ضدانگل خوراکی اختصاصی اسب (Ivermectin، Praziquantel، Moxidectin)',
+          'تقویت‌کننده‌های سیستم ایمنی، مکمل‌های تخصصی رشد و استحکام سم (Biotin، Zinc، Methionine)'
+        ]
+      },
+      consultation: {
+        title: 'مشاوره نسخه‌پیچی، دوزسنجی و فارماکوویژیلانس',
+        icon: 'fa-stethoscope',
+        colorClass: 'bg-emerald-grad',
+        description: 'خدمات تخصصی فارماکولوژی بالینی، بررسی تداخلات دارویی و پایش رژیم‌های درمانی تحت نظارت مستقیم دکتر فرهاد بازدار:',
+        items: [
+          'بررسی دقیق تداخلات دارویی و جلوگیری از عوارض همپوشانی در نسخ ترکیبی',
+          'محاسبه دقیق دوزاژ دارویی بر پایه وزن، سن، گونه و وضعیت فیزیولوژیک حیوان',
+          'تنظیم پروتکل‌های درمانی متناسب با نژادهای دارای حساسیت ژنتیکی (نظیر نقص MDR1)',
+          'پیشنهاد جایگزین‌های درمانی موثر و هم‌ارز دارویی در زمان کمبودهای مقطعی',
+          'همکاری بالینی و پشتیبانی علمی پیوسته برای درمانگاه‌ها و دامپزشکان معالج منطقه'
         ]
       }
     }
   };
+
+  /* Helper function to test reduced motion preference */
+  function isReducedMotionPreferred() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
 
   document.addEventListener('DOMContentLoaded', () => {
     initLiveWorkingHours();
@@ -51,6 +88,7 @@
     initNavScrollSpy();
     initNavCatCompanion();
     initModalsAndEvents();
+    initFAQAccordion();
   });
 
   /* ==================== 1. LIVE WORKING HOURS CALCULATOR ==================== */
@@ -126,7 +164,7 @@
         inThrottle = true;
         setTimeout(() => inThrottle = false, limit);
       }
-    }
+    };
   }
 
   /* ==================== 2. HEADER SCROLL & STICKY ==================== */
@@ -161,7 +199,7 @@
     toggleBtn.addEventListener('click', () => {
       const isOpen = toggleBtn.classList.toggle('open');
       drawer.classList.toggle('active', isOpen);
-      toggleBtn.setAttribute('aria-expanded', isOpen);
+      toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
     });
 
     links.forEach(link => {
@@ -175,13 +213,15 @@
 
   /* ==================== 4. 3D TILT & PARALLAX EFFECT ==================== */
   function initParallaxAndTilt() {
+    if (isReducedMotionPreferred()) return;
+
     const heroCard = document.getElementById('hero-visual-card');
     if (!heroCard) return;
     
     let ticking = false;
 
     heroCard.addEventListener('mousemove', (e) => {
-      if (window.innerWidth < 992) return;
+      if (window.innerWidth < 992 || isReducedMotionPreferred()) return;
       if (!ticking) {
         window.requestAnimationFrame(() => {
           const rect = heroCard.getBoundingClientRect();
@@ -213,17 +253,28 @@
   function initParticleSystem() {
     const canvas = document.getElementById('particles-canvas');
     if (!canvas) return;
-    const ctx = canvas.getContext('2d');
 
+    // Disable completely on reduced motion or small screens (< 480px) for performance
+    if (isReducedMotionPreferred() || window.innerWidth < 480) {
+      canvas.style.display = 'none';
+      return;
+    }
+
+    const ctx = canvas.getContext('2d');
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
     window.addEventListener('resize', throttle(() => {
+      if (window.innerWidth < 480 || isReducedMotionPreferred()) {
+        canvas.style.display = 'none';
+        return;
+      }
+      canvas.style.display = 'block';
       width = canvas.width = window.innerWidth;
       height = canvas.height = window.innerHeight;
     }, 200));
 
-    const particleCount = window.innerWidth < 768 ? 20 : 45;
+    const particleCount = window.innerWidth < 768 ? 15 : 40;
     const particles = [];
     const colors = ['rgba(13, 148, 136, 0.4)', 'rgba(2, 132, 199, 0.35)', 'rgba(245, 158, 11, 0.3)'];
 
@@ -231,10 +282,10 @@
       particles.push({
         x: Math.random() * width,
         y: Math.random() * height,
-        radius: Math.random() * 3 + 1,
+        radius: Math.random() * 2.5 + 1,
         color: colors[Math.floor(Math.random() * colors.length)],
-        vx: (Math.random() - 0.5) * 0.4,
-        vy: (Math.random() - 0.5) * 0.4 - 0.2,
+        vx: (Math.random() - 0.5) * 0.35,
+        vy: (Math.random() - 0.5) * 0.35 - 0.15,
         alpha: Math.random() * 0.5 + 0.2
       });
     }
@@ -243,7 +294,7 @@
     let isVisible = true;
 
     function render() {
-      if (!isVisible) return;
+      if (!isVisible || isReducedMotionPreferred()) return;
       ctx.clearRect(0, 0, width, height);
 
       particles.forEach((p) => {
@@ -267,7 +318,7 @@
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         isVisible = entry.isIntersecting;
-        if (isVisible) {
+        if (isVisible && !isReducedMotionPreferred()) {
           render();
         } else {
           cancelAnimationFrame(animationFrameId);
@@ -315,6 +366,10 @@
           animated = true;
           counters.forEach((counter) => {
             const target = +counter.getAttribute('data-target');
+            if (isReducedMotionPreferred()) {
+              counter.textContent = target.toLocaleString('fa-IR');
+              return;
+            }
             let current = 0;
             const step = Math.ceil(target / 40);
 
@@ -353,7 +408,7 @@
     btn.addEventListener('click', () => {
       window.scrollTo({
         top: 0,
-        behavior: 'smooth'
+        behavior: isReducedMotionPreferred() ? 'auto' : 'smooth'
       });
     });
   }
@@ -387,7 +442,7 @@
         navScrollTimeout = setTimeout(() => {
           isNavClickScrolling = false;
         }, 100);
-        return; // Ignore scroll events while smooth scrolling from click
+        return;
       }
 
       if (!ticking) {
@@ -432,6 +487,13 @@
 
     const left = linkRect.left - listRect.left;
     const width = linkRect.width;
+
+    if (isReducedMotionPreferred()) {
+      catCompanion.style.left = left + 'px';
+      catCompanion.style.width = width + 'px';
+      catPrevLeft = left;
+      return;
+    }
 
     if (animate && Math.abs(left - catPrevLeft) > 5) {
       const tilt = left > catPrevLeft ? '14deg' : '-14deg';
@@ -485,98 +547,180 @@
     }, 200));
   }
 
-  /* ==================== 10. MODALS & EVENTS ==================== */
+  /* ==================== 10. ACCESSIBLE MODALS & FOCUS TRAP ==================== */
+  let lastFocusedElement = null;
+
+  function trapModalFocus(modal) {
+    const focusableSelectors = 'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
+    const focusables = Array.from(modal.querySelectorAll(focusableSelectors));
+    if (focusables.length === 0) return;
+
+    const firstElement = focusables[0];
+    const lastElement = focusables[focusables.length - 1];
+
+    setTimeout(() => {
+      firstElement.focus();
+    }, 60);
+
+    function keyHandler(e) {
+      if (e.key !== 'Tab') return;
+
+      if (e.shiftKey) {
+        if (document.activeElement === firstElement) {
+          e.preventDefault();
+          lastElement.focus();
+        }
+      } else {
+        if (document.activeElement === lastElement) {
+          e.preventDefault();
+          firstElement.focus();
+        }
+      }
+    }
+
+    modal._focusTrapKeyHandler = keyHandler;
+    modal.addEventListener('keydown', keyHandler);
+  }
+
+  function untrapModalFocus(modal) {
+    if (modal && modal._focusTrapKeyHandler) {
+      modal.removeEventListener('keydown', modal._focusTrapKeyHandler);
+      modal._focusTrapKeyHandler = null;
+    }
+  }
+
+  function openModalElement(modal) {
+    if (!modal) return;
+    lastFocusedElement = document.activeElement;
+    modal.classList.add('active');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    trapModalFocus(modal);
+  }
+
+  function closeModalElement(modal) {
+    if (!modal) return;
+    untrapModalFocus(modal);
+    modal.classList.remove('active');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+      lastFocusedElement.focus();
+      lastFocusedElement = null;
+    }
+  }
+
   function initModalsAndEvents() {
-    // Expose needed methods securely if HTML inline handlers exist
-    // However, it's better to attach events via JS. Let's expose to window safely since HTML uses onclick
-    
     window.openConsultationModal = function () {
       const modal = document.getElementById('consultation-modal');
-      if (modal) {
-        modal.classList.add('active');
-        modal.setAttribute('aria-hidden', 'false');
-      }
+      openModalElement(modal);
     };
 
     window.closeConsultationModal = function () {
       const modal = document.getElementById('consultation-modal');
-      if (modal) {
-        modal.classList.remove('active');
-        modal.setAttribute('aria-hidden', 'true');
-      }
+      closeModalElement(modal);
     };
 
     window.openCategoryModal = function (categoryKey) {
       const modal = document.getElementById('category-modal');
       const content = document.getElementById('category-modal-content');
-      if (!modal || !content || !CONFIG.categoryData[categoryKey]) return;
+      const template = document.getElementById('category-modal-template');
+      if (!modal || !content || !template || !CONFIG.categoryData[categoryKey]) return;
 
       const data = CONFIG.categoryData[categoryKey];
 
-      content.innerHTML = `
-        <div class="category-modal-header">
-          <div class="modal-icon-wrap ${data.colorClass}">
-            <i class="fa-solid ${data.icon}"></i>
-          </div>
-          <div>
-            <h3 class="modal-title">${data.title}</h3>
-            <p class="modal-subtitle">اطلاعات داروها و فرآورده‌های درمانی موجود</p>
-          </div>
-        </div>
-        <div class="category-modal-body">
-          <p style="color: var(--text-main); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1rem;">${data.description}</p>
-          <h4>اقلام شاخص و پرکاربرد این رده:</h4>
-          <ul>
-            ${data.items.map(item => `<li>${item}</li>`).join('')}
-          </ul>
-          <div style="background: var(--light-bg); border-radius: 12px; padding: 1rem; margin-top: 1.5rem; border: 1px dashed var(--primary);">
-            <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
-              <i class="fa-solid fa-circle-info" style="color: var(--primary);"></i>
-              برای استعلام موجودی لحظه‌ای یا دوز دقیق هر قلم دارویی می‌توانید مستقیماً با دکتر بازدار به شماره ${CONFIG.phone} تماس گرفته یا در واتس‌اپ پیام ارسال فرمایید.
-            </p>
-          </div>
-          <div style="margin-top: 1.5rem; display: flex; gap: 0.8rem;">
-            <button class="btn btn-primary w-100" type="button" id="btn-modal-consult">
-              <i class="fa-solid fa-file-prescription"></i> استعلام نسخه و موجودی
-            </button>
-          </div>
-        </div>
-      `;
+      // Clone template content cleanly without any HTML string injection
+      const clone = template.content.cloneNode(true);
 
-      document.getElementById('btn-modal-consult').addEventListener('click', () => {
-        window.closeCategoryModal();
-        window.openConsultationModal();
-      });
+      // Set category badge color & icon safely
+      const iconWrap = clone.querySelector('.modal-icon-wrap');
+      if (iconWrap && data.colorClass) {
+        iconWrap.className = `modal-icon-wrap ${data.colorClass}`;
+      }
 
-      modal.classList.add('active');
-      modal.setAttribute('aria-hidden', 'false');
+      const iconEl = clone.querySelector('.modal-icon-wrap i');
+      if (iconEl && data.icon) {
+        iconEl.className = `fa-solid ${data.icon}`;
+      }
+
+      // Populate Title safely via textContent
+      const titleEl = clone.querySelector('.modal-title');
+      if (titleEl) {
+        titleEl.textContent = data.title;
+      }
+
+      // Populate Description safely
+      const descEl = clone.querySelector('.category-modal-description');
+      if (descEl) {
+        descEl.textContent = data.description;
+      }
+
+      // Populate dynamic items list safely via textContent
+      const itemsList = clone.querySelector('.category-modal-items');
+      if (itemsList && Array.isArray(data.items)) {
+        itemsList.textContent = '';
+        data.items.forEach((itemText) => {
+          const li = document.createElement('li');
+          li.textContent = itemText;
+          itemsList.appendChild(li);
+        });
+      }
+
+      // Populate Notice text safely
+      const noticeEl = clone.querySelector('.category-modal-notice');
+      if (noticeEl) {
+        noticeEl.textContent = `برای استعلام موجودی لحظه‌ای یا دوز دقیق هر قلم دارویی می‌توانید مستقیماً با دکتر بازدار به شماره ${CONFIG.phone} تماس گرفته یا در واتس‌اپ پیام ارسال فرمایید.`;
+      }
+
+      // Attach event listener to consultation button
+      const consultBtn = clone.querySelector('#btn-modal-consult');
+      if (consultBtn) {
+        consultBtn.addEventListener('click', () => {
+          window.closeCategoryModal();
+          window.openConsultationModal();
+        });
+      }
+
+      // Clear previous content and append newly populated clone
+      content.textContent = '';
+      content.appendChild(clone);
+
+      openModalElement(modal);
     };
 
     window.closeCategoryModal = function () {
       const modal = document.getElementById('category-modal');
-      if (modal) {
-        modal.classList.remove('active');
-        modal.setAttribute('aria-hidden', 'true');
-      }
+      closeModalElement(modal);
     };
 
+    // Close modal on background overlay click
     document.querySelectorAll('.modal-overlay').forEach((overlay) => {
       overlay.addEventListener('click', (e) => {
         if (e.target === overlay) {
-          overlay.classList.remove('active');
-          overlay.setAttribute('aria-hidden', 'true');
+          closeModalElement(overlay);
         }
       });
     });
 
+    // Close modals with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const activeModal = document.querySelector('.modal-overlay.active');
+        if (activeModal) {
+          closeModalElement(activeModal);
+        }
+      }
+    });
+
+    // Consultation form submission to WhatsApp
     const form = document.getElementById('consultation-form');
     if (form) {
       form.addEventListener('submit', (e) => {
         e.preventDefault();
-        const petType = document.getElementById('pet-type').value;
-        const medicine = document.getElementById('medicine-name').value;
-        const phone = document.getElementById('user-phone').value;
-        const note = document.getElementById('user-note').value;
+        const petType = document.getElementById('pet-type') ? document.getElementById('pet-type').value : '';
+        const medicine = document.getElementById('medicine-name') ? document.getElementById('medicine-name').value : '';
+        const phone = document.getElementById('user-phone') ? document.getElementById('user-phone').value : '';
+        const note = document.getElementById('user-note') ? document.getElementById('user-note').value : '';
 
         const textMsg = `درخواست استعلام داروخانه دامپزشکی نوریاقدی (دکتر فرهاد بازدار):
 - گونه حیوان: ${petType}
@@ -589,18 +733,101 @@ ${note ? `- توضیحات: ${note}` : ''}`;
         window.closeConsultationModal();
         showToast('درخواست شما ثبت شد؛ در حال اتصال به واتس‌اپ دکتر بازدار...', 'success');
 
-        // Removed setTimeout to avoid popup blocker
         window.location.href = waUrl;
       });
     }
 
     window.copyPharmacyAddress = function () {
-      navigator.clipboard.writeText(CONFIG.address).then(() => {
-        showToast('نشانی دقیق داروخانه نوریاقدی کپی شد.', 'success');
-      }).catch(() => {
-        showToast('امکان کپی خودکار نشانی فراهم نشد.', 'warning');
-      });
+      const addressText = CONFIG.address;
+
+      // Fallback for non-secure context or older browsers lacking Async Clipboard API
+      function fallbackCopy(text) {
+        try {
+          const textArea = document.createElement('textarea');
+          textArea.value = text;
+          textArea.style.position = 'fixed';
+          textArea.style.top = '0';
+          textArea.style.left = '0';
+          textArea.style.width = '2em';
+          textArea.style.height = '2em';
+          textArea.style.padding = '0';
+          textArea.style.border = 'none';
+          textArea.style.outline = 'none';
+          textArea.style.boxShadow = 'none';
+          textArea.style.background = 'transparent';
+          textArea.style.opacity = '0';
+          textArea.setAttribute('readonly', '');
+          document.body.appendChild(textArea);
+          textArea.focus();
+          textArea.select();
+          textArea.setSelectionRange(0, 99999);
+
+          const successful = document.execCommand('copy');
+          document.body.removeChild(textArea);
+
+          if (successful) {
+            showToast('نشانی دقیق داروخانه نوریاقدی کپی شد.', 'success');
+          } else {
+            showToast('امکان کپی خودکار نشانی فراهم نشد. لطفاً نشانی را دستی یادداشت فرمایید.', 'warning');
+          }
+        } catch (err) {
+          showToast('امکان کپی خودکار نشانی فراهم نشد. لطفاً نشانی را دستی یادداشت فرمایید.', 'warning');
+        }
+      }
+
+      // Check modern Clipboard API support with Secure Context (HTTPS or localhost)
+      if (window.isSecureContext && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(addressText)
+          .then(() => {
+            showToast('نشانی دقیق داروخانه نوریاقدی کپی شد.', 'success');
+          })
+          .catch(() => {
+            fallbackCopy(addressText);
+          });
+      } else {
+        fallbackCopy(addressText);
+      }
     };
+  }
+
+  /* ==================== 11. FAQ ACCORDION ==================== */
+  function initFAQAccordion() {
+    const faqItems = document.querySelectorAll('.faq-item');
+    if (!faqItems.length) return;
+
+    faqItems.forEach((item) => {
+      const questionBtn = item.querySelector('.faq-question');
+      const answer = item.querySelector('.faq-answer');
+      if (!questionBtn || !answer) return;
+
+      questionBtn.addEventListener('click', () => {
+        const isExpanded = questionBtn.getAttribute('aria-expanded') === 'true';
+
+        // Close other FAQ items for a clean accordion
+        faqItems.forEach((otherItem) => {
+          if (otherItem !== item) {
+            const otherBtn = otherItem.querySelector('.faq-question');
+            const otherAns = otherItem.querySelector('.faq-answer');
+            if (otherBtn && otherAns) {
+              otherBtn.setAttribute('aria-expanded', 'false');
+              otherItem.classList.remove('open');
+              otherAns.style.maxHeight = null;
+            }
+          }
+        });
+
+        // Toggle current item
+        if (isExpanded) {
+          questionBtn.setAttribute('aria-expanded', 'false');
+          item.classList.remove('open');
+          answer.style.maxHeight = null;
+        } else {
+          questionBtn.setAttribute('aria-expanded', 'true');
+          item.classList.add('open');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
   }
 
   /* ==================== 12. TOAST NOTIFICATION ==================== */
